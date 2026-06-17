@@ -481,3 +481,10 @@ java -Dlogging.level.com.claw=ERROR -jar claw-cli.jar
 | JSON | Jackson 2.15.4 |
 | 测试 | JUnit 5.9.3 + Mockito 4.11.0 |
 | 日志 | SLF4J + Logback |
+
+---
+
+## 联系方式
+
+- 微信：allenu
+- 邮箱：3433256865@qq.com
