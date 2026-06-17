@@ -1,0 +1,7 @@
+target/
+*.class
+*.so
+.idea/
+*.iml
+.DS_Store
+build_start.bat
